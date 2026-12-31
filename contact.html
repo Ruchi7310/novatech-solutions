@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | NovaTech Solutions</title>
+  <meta name="description" content="Contact NovaTech Solutions about your software project.">
+  <meta name="theme-color" content="#0a1a33">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header on-dark">
+    <nav class="container nav" aria-label="Main">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo.svg" alt="" width="32" height="32">
+        NovaTech Solutions
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul class="nav-list" id="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-head on-dark">
+      <div class="container"><h1>Contact us</h1><p>Tell us about your project and what a good outcome looks like.</p></div>
+    </header>
+
+    <section class="section" aria-label="Contact form and details">
+      <div class="container contact-grid">
+        <form class="form" id="contact-form" novalidate>
+          <h2>Send a message</h2>
+          <p class="hint">All fields are required. This demo form checks your input but does not send it.</p>
+          <noscript><p class="error">Turn on JavaScript to use this form.</p></noscript>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="email-error">
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" maxlength="120" required aria-describedby="subject-error">
+            <p class="error" id="subject-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required maxlength="2000" aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <div><button class="btn btn--primary" type="submit" disabled>Check message</button></div>
+          <p class="form-status" role="status"></p>
+        </form>
+
+        <aside class="contact-info" aria-labelledby="info-title">
+          <h2 id="info-title">Company information</h2>
+          <p class="hint">Sample details for a fictional company.</p>
+          <dl>
+            <dt>Email</dt><dd>hello@novatech.example</dd>
+            <dt>Phone</dt><dd>+91 00000 00000</dd>
+            <dt>Office</dt><dd>Bengaluru, Karnataka, India</dd>
+            <dt>Hours</dt><dd>Monday to Friday, 9:30 am to 6:30 pm IST</dd>
+          </dl>
+          <h3>Social media</h3>
+          <ul class="social">
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X<span class="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p><a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt="" width="32" height="32">NovaTech Solutions</a></p>
+          <p>Software, cloud and design services for growing businesses.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li>hello@novatech.example</li>
+            <li>Bengaluru, India</li>
+            <li><a href="contact.html">Send us a message</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-note">&copy; <span data-year>2026</span> NovaTech Solutions. A fictional company built as a portfolio project: its people, clients, quotes and figures are invented.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Scroll to top" hidden>&uarr;</button>
+</body>
+</html>
