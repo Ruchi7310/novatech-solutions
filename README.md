@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NovaTech Solutions
 
 A responsive, four-page corporate website for a fictional IT company, built with HTML5, CSS3 and vanilla JavaScript. No frameworks, libraries or build step.
@@ -103,3 +104,7 @@ All paths are relative, so the site works from that sub-folder. File names are c
 ## Testing done
 
 Checked in headless Chromium: internal links and assets, the main interactions, and no horizontal overflow at 320, 375, 768, 1024 and 1440px. Not yet tested in Safari, Firefox, on physical phones or with a screen reader, and no Lighthouse audit has been run.
+=======
+# novatech-solutions
+Responsive corporate business website using HTML, CSS and JavaScript
+>>>>>>> db89ec09b11193ade24789b40f390aa31be951c8
